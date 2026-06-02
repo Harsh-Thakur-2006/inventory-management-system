@@ -1,0 +1,19 @@
+{
+  "testing": "Testing...",
+  "bookNotFound": "Book with ID {{id}} was not found",
+  "BookUpdatedSuccessfully": "Book updated successfully",
+  "BookDeletedSuccessfully": "Book deleted successfully",
+
+  "bookNameRequired": "Book name is required",
+  "bookNameLengthValidation": "Book name must be between 5 and 50 characters",
+
+  "stockCountRequired": "Stock count is required",
+  "stockCountValidation": "Stock count must be between 1 and 255",
+
+  "priceRequired": "Price is required",
+  "priceValidation": "Price must be between 1 and 1000$",
+
+  "imageUrlValidation": "Image must be a valid URL",
+
+  "invalidBookId": "Invalid Book ID"
+}

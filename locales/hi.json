@@ -1,0 +1,20 @@
+{
+  "testing": "परीक्षण...",
+
+  "bookNotFound": "आईडी {{id}} वाली पुस्तक नहीं मिली",
+  "BookUpdatedSuccessfully": "पुस्तक सफलतापूर्वक अपडेट की गई",
+  "BookDeletedSuccessfully": "पुस्तक सफलतापूर्वक हटाई गई",
+
+  "bookNameRequired": "पुस्तक का नाम आवश्यक है",
+  "bookNameLengthValidation": "पुस्तक का नाम 5 से 50 अक्षरों के बीच होना चाहिए",
+
+  "stockCountRequired": "स्टॉक की संख्या आवश्यक है",
+  "stockCountValidation": "स्टॉक की संख्या 1 से 255 के बीच होनी चाहिए",
+
+  "priceRequired": "कीमत आवश्यक है",
+  "priceValidation": "कीमत 1 से 1000$ के बीच होनी चाहिए",
+
+  "imageUrlValidation": "छवि का URL मान्य होना चाहिए",
+
+  "invalidBookId": "अमान्य पुस्तक आईडी"
+}
